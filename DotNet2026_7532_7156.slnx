@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="BL/BL.csproj" Id="389cfbd2-60ba-497d-bbbf-76b151b7b187" />
+  <Project Path="BlTest/BlTest.csproj" Id="ce546be7-adea-4df6-b7c5-a3a735610fe0" />
+  <Project Path="DalFacade/DalFacade.csproj" />
+  <Project Path="DalList/DalList.csproj" />
+  <Project Path="DalTest/DalTest.csproj" />
+  <Project Path="DalXml/DalXml.csproj" Id="7379b1c9-3c79-4a35-8f47-c3ac42e262d1" />
+  <Project Path="Tools/Tools.csproj" />
+</Solution>
